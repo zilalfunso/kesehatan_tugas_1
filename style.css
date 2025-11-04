@@ -1,0 +1,400 @@
+
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #28a745; 
+    --dark-color: #333;
+    --light-color: #f8f9fa;
+    --white-color: #ffffff;
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; 
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--dark-color);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+}
+
+section {
+    padding: 4rem 2rem;
+}
+
+section:nth-child(even) {
+    background-color: var(--light-color);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* ==== TOMBOL CALL-TO-ACTION (CTA) ==== */
+.cta-button {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #218838; 
+    transform: translateY(-3px); 
+}
+
+/* ==== HEADER & NAVIGASI ==== */
+header {
+    background-color: var(--white-color);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark-color);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+.menu-toggle {
+    display: none; 
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* ==== BAGIAN UTAMA (HERO) ==== */
+#hero {
+    background: linear-gradient(rgba(0, 123, 255, 0.7), rgba(0, 123, 255, 0.5)), 
+                url('background.png') no-repeat center center/cover;
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white-color);
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    max-width: 600px;
+}
+
+/* ==== BAGIAN LAYANAN ==== */
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap; /* Agar responsif */
+}
+
+.service-card {
+    background-color: var(--white-color);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    text-align: center;
+    flex-basis: 300px; /* Lebar dasar kartu */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px); /* Efek interaktif */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.service-card i {
+    font-size: 3rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+/* ==== BAGIAN TIPS KESEHATAN ==== */
+.tips-container {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.tip-card {
+    background: var(--white-color);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    overflow: hidden;
+    flex-basis: 400px;
+    max-width: 100%;
+}
+
+.tip-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.tip-content {
+    padding: 1.5rem;
+}
+
+/* ==== BAGIAN KONTAK (FORM) ==== */
+#contact-form {
+    max-width: 700px;
+    margin: 0 auto;
+    background: var(--white-color);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+#contact p {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: var(--font-body);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+#contact-form button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+/* ==== FOOTER ==== */
+footer {
+    background-color: var(--dark-color);
+    color: var(--light-color);
+    text-align: center;
+    padding: 2rem;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+/* ==== RESPONSIVITAS ==== */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+    
+    nav {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block; /* Tampilkan tombol hamburger */
+    }
+
+    .nav-links {
+        display: none; /* Sembunyikan menu di mobile */
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        background-color: var(--white-color);
+    }
+
+    .nav-links.active {
+        display: flex; /* Tampilkan menu saat di-klik */
+    }
+
+    .nav-links li {
+        margin: 1rem 0;
+    }
+    
+    .services-container, .tips-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    #hero {
+        min-height: 70vh;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+    
+    section {
+        padding: 2rem 1rem;
+    }
+}
+#about
+{
+    background-color: var(--white-color); /* Latar belakang putih */
+}
+
+.about-container {
+    display: flex;
+    align-items: center; /* Membuat gambar & teks sejajar di tengah */
+    gap: 2rem; /* Jarak antara gambar dan teks */
+    flex-wrap: wrap; /* Akan pindah ke bawah di layar kecil */
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about-image,
+.about-content {
+    flex: 1; /* Bagi ruang secara merata */
+    min-width: 300px; /* Lebar minimum sebelum pindah ke bawah */
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 10px; /* Sudut melengkung */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Bayangan halus */
+}
+
+.about-content h3 {
+    font-size: 1.8rem;
+    color: var(--secondary-color); /* Warna hijau (sekunder) */
+    margin-bottom: 1rem;
+}
+
+.about-content p {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+/* ==== MEMBUAT KARTU TIPS INTERAKTIF ==== */
+
+.tip-card {
+    position: relative; /* Diperlukan agar link bisa di-posisikan */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transisi untuk hover */
+}
+
+/* Efek hover sama seperti kartu layanan */
+.tip-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.tip-card a {
+    text-decoration: none; /* Hapus garis bawah link */
+    color: inherit; /* Gunakan warna teks normal (tidak biru) */
+}
+
+/* Trik untuk membuat link menutupi seluruh kartu */
+.tip-card a::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+/* ==== MEMPERBAIKI TAMPILAN LINK DI KARTU TIPS ==== */
+
+.tip-card a {
+    text-decoration: none; /* <-- INI UNTUK MENGHILANGKAN GARIS BAWAH */
+    color: inherit;        /* <-- INI UNTUK MENGEMBALIKAN WARNA TEKS JADI HITAM */
+}
+
+/* Ini untuk memastikan seluruh area kartu tetap bisa diklik */
+.tip-card a::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}

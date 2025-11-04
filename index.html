@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthHub - Solusi Kesehatan Anda</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#hero" class="logo">HealthHub</a>
+            <ul class="nav-links">
+    <li><a href="#about">Tentang Kami</a></li>
+    <li><a href="#services">Layanan</a></li>
+    <li><a href="#tips">Tips Sehat</a></li>
+    <li><a href="#contact">Kontak</a></li>
+</ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1>Jaga Kesehatan Anda Bersama Kami</h1>
+                <p>Dapatkan informasi, layanan, dan tips kesehatan terbaik langsung dari ahlinya.</p>
+                <a href="#services" class="cta-button">Lihat Layanan Kami</a>
+            </div>
+        </section>
+        </section> <section id="about">
+            <h2>Tentang Kami</h2>
+            <div class="about-container">
+                <div class="about-image">
+                    <img src="dokter.jpg" alt="Tim HealthHub">
+                </div>
+                <div class="about-content">
+                    <h3>Komitmen Kami untuk Kesehatan Anda</h3>
+                    <p>
+                        HealthHub adalah platform kesehatan digital terdepan yang didedikasikan untuk memberikan Anda akses mudah ke layanan dan informasi kesehatan yang tepercaya.
+                    </p>
+                    <p>
+                        Misi kami adalah menjembatani kesenjangan antara Anda dan para profesional medis, memastikan bahwa setiap orang dapat membuat keputusan yang lebih baik tentang kesehatan mereka dengan percaya diri.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="services">
+            <h2>Layanan Kami</h2>
+            <div class="services-container">
+                <div class="service-card">
+                    <i class="fas fa-user-md"></i>
+                    <h3>Konsultasi Dokter</h3>
+                    <p>Bicarakan keluhan Anda dengan dokter profesional secara online kapan saja.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-pills"></i>
+                    <h3>Informasi Obat</h3>
+                    <p>Cari tahu informasi lengkap dan dosis obat yang Anda butuhkan dengan akurat.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-hospital-user"></i>
+                    <h3>Info Rumah Sakit</h3>
+                    <p>Temukan rumah sakit rekanan terdekat dengan layanan terbaik di kota Anda.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tips">
+            <h2>Tips Kesehatan Harian</h2>
+            <div class="tips-container">
+                
+                <article class="tip-card">
+                    <a href="https://keslan.kemkes.go.id/view_artikel/3467/pola-makan-yang-sehat" target="_blank" rel="noopener noreferrer">
+                        <img src="makanan sehat.png" alt="Orang makan salad">
+                        <div class="tip-content">
+                            <h3>Mulai Pola Makan Sehat</h3>
+                            <p>Perbanyak konsumsi buah dan sayur untuk memenuhi kebutuhan vitamin dan mineral harian Anda.</p>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tip-card">
+                    <a href="https://hellosehat.com/kebugaran/tips-olahraga/cara-untuk-memulai-olahraga/" target="_blank" rel="noopener noreferrer">
+                        <img src="running.jpg" alt="Orang sedang jogging">
+                        <div class="tip-content">
+                            <h3>Rutin Berolahraga</h3>
+                            <p>Luangkan waktu minimal 30 menit setiap hari untuk aktivitas fisik agar tubuh tetap bugar.</p>
+                        </div>
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Hubungi Kami</h2>
+            <p>Ada pertanyaan atau butuh informasi lebih lanjut? Isi form di bawah ini.</p>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Nama:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Pesan:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="cta-button">Kirim Pesan</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 HealthHub. Semua Hak Cipta Dilindungi.</p>
+        <p>Kontak: 0859 4752 2972 | info@healthhub.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
